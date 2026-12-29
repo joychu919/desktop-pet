@@ -1,0 +1,14 @@
+.DS_Store
+outputs/
+work/maps/
+work/v05check/
+*.mp3
+*.mov
+*.jpg
+*.jpeg
+*.mp4
+*.wav
+!work/Chirp.wav
+.env*
+*.zip
+desktop-test.png
